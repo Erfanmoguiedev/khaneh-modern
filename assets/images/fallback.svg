@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="تصویر محصول در دسترس نیست">
+  <rect width="600" height="600" rx="48" fill="#F1F4F9"/>
+  <rect x="200" y="235" width="200" height="150" rx="20" fill="none" stroke="#9AA9BF" stroke-width="10"/>
+  <path d="M200 265h200M245 235v-25h110v25" fill="none" stroke="#9AA9BF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="312" r="16" fill="#2878F0"/>
+  <path d="M250 365h100" stroke="#9AA9BF" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+# Internal design/review artifacts - never publish
+.taste-skill/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
